@@ -1,0 +1,24 @@
+{
+  "next_id": 3,
+  "records": [
+    {
+      "data_type": "temp",
+      "description": "te",
+      "id": 2,
+      "status": "critical",
+      "timestamp": "2026-06-12 10:22:41",
+      "unit": "c",
+      "value": 1.0
+    }
+  ],
+  "thresholds": [
+    {
+      "critical_max": 10000.0,
+      "critical_min": 30.0,
+      "data_type": "temp",
+      "unit": "c",
+      "warning_max": 1000.0,
+      "warning_min": 20.0
+    }
+  ]
+}
